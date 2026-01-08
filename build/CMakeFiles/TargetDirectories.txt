@@ -1,0 +1,4 @@
+/Users/eugeneagbor/OpenGL/SpaceCraft/build/CMakeFiles/glad.dir
+/Users/eugeneagbor/OpenGL/SpaceCraft/build/CMakeFiles/SpaceCraft.dir
+/Users/eugeneagbor/OpenGL/SpaceCraft/build/CMakeFiles/edit_cache.dir
+/Users/eugeneagbor/OpenGL/SpaceCraft/build/CMakeFiles/rebuild_cache.dir
